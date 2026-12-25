@@ -1,0 +1,33 @@
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.local
+
+# Local datasets and cache
+anime_tracker.db
+cache/
+eda_output/
+
+# Frontend build files
+node_modules/
+dist/
+build/
+
+# MLflow local tracking
+mlflow.db
+mlartifacts/
+mlruns/
+
+# Project 3 evaluation results
+!results/
+!results/*.json
+
+# Trained models required by the app
+!models/
+!models/anime_rating_pytorch.pth
+!models/anime_rating_preprocessor.joblib

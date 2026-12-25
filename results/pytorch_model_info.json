@@ -1,0 +1,32 @@
+{
+  "experiment_name": "Anime_Rating_PyTorch_Experiments",
+  "tracking_uri": "C:\\Users\\Slimy\\Documents\\Anime_Tracker_Project3_PyTorch_MLflow_Optuna-2\\Anime_Tracker_Project3_PyTorch_MLflow\\mlruns",
+  "best_parameters": {
+    "hidden_size": 32,
+    "learning_rate": 0.00023426581058204064,
+    "batch_size": 16,
+    "epochs": 120
+  },
+  "best_validation_mae": 0.7836064100265503,
+  "test_metrics": {
+    "mae": 0.7261301875114441,
+    "mse": 0.849714457988739,
+    "rmse": 0.9217995758236923,
+    "r2": -0.17088043689727783
+  },
+  "training_records": 421,
+  "test_records": 106,
+  "model_file": "models\\anime_rating_pytorch.pth",
+  "preprocessor_file": "models\\anime_rating_preprocessor.joblib",
+  "model_type": "PyTorch feed-forward neural network",
+  "target": "mean",
+  "features": [
+    "year",
+    "num_episodes",
+    "genre_count",
+    "studio_count",
+    "season",
+    "genres",
+    "studios"
+  ]
+}
