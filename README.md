@@ -222,7 +222,7 @@ The app uses the PyTorch model when `models/anime_rating_pytorch.pth` and
 `models/anime_rating_preprocessor.joblib` exist. If the Project 3 model has not
 been trained yet, it can still use the existing Project 2 scikit-learn model.
 
-### Project 3 generated files
+###  The Project 3 generated files
 
 - `torch_model.py` — PyTorch neural-network architecture.
 - `torch_training.py` — data preparation, Optuna objective, final training,
